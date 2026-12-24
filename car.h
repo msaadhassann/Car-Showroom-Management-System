@@ -1,7 +1,8 @@
 #pragma once
 #include <string>
 
-struct Car {
+struct Car
+{
     int id = 0;
     std::string brand;
     std::string model;
@@ -10,6 +11,6 @@ struct Car {
     int km = 0;
     std::string fuel;
     std::string transmission;
-    int engineCC = 0;          // engine capacity in cc (0 for electric)
+    int engineCC = 0;
     std::string color;
 };

@@ -1,5 +1,4 @@
 id,brand,model,year,price,km,fuel,transmission,engineCC,color
-1,Honda,Vezel,2017,2565000,75500,Hybrid,Automatic,1500,Red
 2,Suzuki,Swift,2023,3410000,38500,Petrol,Automatic,1200,Grey
 3,Suzuki,Cultus,2023,2995000,26000,Petrol,Manual,1000,Black
 4,Hyundai,Tucson,2021,5600000,43500,Petrol,Automatic,2000,Blue
@@ -39,3 +38,6 @@ id,brand,model,year,price,km,fuel,transmission,engineCC,color
 38,Suzuki,Cultus,2022,2920000,57500,Petrol,Manual,1000,Silver
 39,KIA,Picanto,2021,2445000,44000,Petrol,Automatic,1000,Silver
 40,BMW,3 Series,2025,13810000,9500,Petrol,Automatic,2000,White
+41,BMW,M5,2021,80000000,25000,Petrol,Automatic,3000,Black
+42,Mercedes,M5,2021,80000000,25000,Petrol,Automatic,3000,White
+43,Horse,New,2025,90000,2000,Petrol,Automatic,1200,White
